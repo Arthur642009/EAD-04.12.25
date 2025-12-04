@@ -1,0 +1,14 @@
+C:\Users\435464624\Documents\EAD-04.12.25\bin\Debug\net8.0\EAD-04.12.25.exe
+C:\Users\435464624\Documents\EAD-04.12.25\bin\Debug\net8.0\EAD-04.12.25.deps.json
+C:\Users\435464624\Documents\EAD-04.12.25\bin\Debug\net8.0\EAD-04.12.25.runtimeconfig.json
+C:\Users\435464624\Documents\EAD-04.12.25\bin\Debug\net8.0\EAD-04.12.25.dll
+C:\Users\435464624\Documents\EAD-04.12.25\bin\Debug\net8.0\EAD-04.12.25.pdb
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.AssemblyInfoInputs.cache
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.AssemblyInfo.cs
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.csproj.CoreCompileInputs.cache
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.dll
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\refint\EAD-04.12.25.dll
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.pdb
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\EAD-04.12.25.genruntimeconfig.cache
+C:\Users\435464624\Documents\EAD-04.12.25\obj\Debug\net8.0\ref\EAD-04.12.25.dll
